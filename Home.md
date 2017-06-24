@@ -1,6 +1,8 @@
 # Makoto
 Start Date: January 1st, 2017
+
 Looking currently for the following people to help contribute: **ANYONE**
+
 Inspiration: https://en.wikipedia.org/wiki/Makoto
 ***
 
